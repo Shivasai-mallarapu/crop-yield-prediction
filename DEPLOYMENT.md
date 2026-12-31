@@ -1,85 +1,46 @@
-# Deployment Guide: AgroPredict
+# Deployment Guide — Indian Crop Yield Prediction
 
-This project is a full-stack web application designed for predicting crop yields using Machine Learning.
+## Local Development
 
-## Technology Stack
-- **Frontend**: React.js (Vite)
-- **Backend**: Node.js (Express)
-- **ML Logic**: TypeScript (Simulated) / Python (Training)
-- **Database**: Firestore (History) / MySQL (Training Source)
-- **Styling**: Tailwind CSS
-
-## Local Setup
-1. Clone the repository.
-2. Install dependencies:
+1. **Install Node dependencies:**
    ```bash
    npm install
    ```
-3. Start the development server:
+2. **Start the full-stack server (Express API + Vite frontend):**
    ```bash
    npm run dev
    ```
+   Open `http://localhost:3000`.
 
-## Deployment Instructions
+3. **Build and run in production mode locally:**
+   ```bash
+   npm run build
+   npm start
+   ```
 
-### 1. Render / Railway
-- Connect your GitHub repository.
-- Set the Build Command: `npm run build`
-- Set the Start Command: `npm start`
-- Add Environment Variables:
-  - `NODE_ENV=production`
-  - `GEMINI_API_KEY` (if using AI features)
+## Retraining the Model (Optional)
 
-### 2. Google Cloud Run
-- Build the Docker image:
-  ```bash
-  docker build -t gcr.io/[PROJECT_ID]/agropredict .
-  ```
-- Push to Container Registry:
-  ```bash
-  docker push gcr.io/[PROJECT_ID]/agropredict
-  ```
-- Deploy to Cloud Run:
-  ```bash
-  gcloud run deploy agropredict --image gcr.io/[PROJECT_ID]/agropredict --platform managed
-  ```
+All trained artifacts are already committed under `artifacts/`, so the web app runs out of the box without Python. To retrain from `data/crop_yield.csv`:
 
-### 4. Vercel (Recommended for Frontend + Serverless)
-- Connect your GitHub repository to Vercel.
-- Vercel will automatically detect the `vercel.json` configuration.
-- The frontend will be served as a static site, and the backend will run as Serverless Functions in the `api/` directory.
-- Build Command: `npm run build`
-- Output Directory: `dist`
-- Framework Preset: `Vite`
+```bash
+pip install -r requirements.txt
+python train_model.py
+python -m pytest -v
+```
 
-## API Documentation
+## Deploying to Vercel
 
-### POST `/api/predict`
-Predicts the expected crop yield.
-- **Body**: `{ state, crop, season, rainfall, temperature, area }`
-- **Returns**: `{ expectedYield, confidence, timestamp, input }`
+1. Import the GitHub repository in Vercel.
+2. **Framework Preset:** `Vite`
+3. **Build Command:** `npm run build`
+4. **Output Directory:** `dist`
+5. `vercel.json` routes `/api/(.*)` to `api/index.ts` (which serves deterministic inference from `artifacts/model_export.json`) and SPA routes to `/index.html`.
 
-### GET `/api/model-metrics`
-Returns evaluation metrics of the trained models.
+> **Note:** No `GEMINI_API_KEY` or external database is required for the default deployment. In-memory prediction history resets on serverless cold starts.
 
-### GET `/api/dataset-stats`
-Returns statistics about the agricultural dataset.
+## Docker Deployment
 
-### GET `/api/prediction-history`
-Returns the last 10 predictions made by users.
-
-## Database Schema (MySQL)
-```sql
-CREATE TABLE crop_yield_data (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    State_Name VARCHAR(100),
-    District_Name VARCHAR(100),
-    Crop VARCHAR(100),
-    Season VARCHAR(50),
-    Temperature FLOAT,
-    Rainfall FLOAT,
-    Area FLOAT,
-    Production FLOAT,
-    Yield FLOAT
-);
+```bash
+docker build -t crop-yield-prediction .
+docker run -p 3000:3000 crop-yield-prediction
 ```
