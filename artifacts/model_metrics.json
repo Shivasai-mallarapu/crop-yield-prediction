@@ -1,0 +1,142 @@
+{
+  "bestModel": "Random Forest",
+  "r2": 0.8481,
+  "r2Log": 0.8224,
+  "mae": 1.4106,
+  "rmse": 4.7037,
+  "targetUnit": "tonnes/hectare",
+  "validationScheme": "Temporal hold-out (Train: 1997-2016, Test: 2017-2020)",
+  "trainRows": 16165,
+  "testRows": 3183,
+  "models": [
+    {
+      "name": "Median Baseline",
+      "kind": "dummy",
+      "cvR2LogMean": -0.1252,
+      "cvR2LogStd": 0.0064,
+      "cvMaeLogMean": 0.5525,
+      "test": {
+        "r2": -0.086,
+        "r2Log": -0.2038,
+        "mae": 3.8534,
+        "rmse": 12.5771
+      },
+      "r2": -0.086,
+      "mae": 3.8534,
+      "rmse": 12.5771
+    },
+    {
+      "name": "Ridge Regression",
+      "kind": "linear",
+      "cvR2LogMean": 0.8338,
+      "cvR2LogStd": 0.0063,
+      "cvMaeLogMean": 0.2395,
+      "test": {
+        "r2": 0.7044,
+        "r2Log": 0.8265,
+        "mae": 1.9772,
+        "rmse": 6.5618
+      },
+      "r2": 0.7044,
+      "mae": 1.9772,
+      "rmse": 6.5618
+    },
+    {
+      "name": "Decision Tree",
+      "kind": "dt",
+      "cvR2LogMean": 0.8314,
+      "cvR2LogStd": 0.0107,
+      "cvMaeLogMean": 0.2516,
+      "test": {
+        "r2": 0.8489,
+        "r2Log": 0.7872,
+        "mae": 1.4716,
+        "rmse": 4.6915
+      },
+      "r2": 0.8489,
+      "mae": 1.4716,
+      "rmse": 4.6915
+    },
+    {
+      "name": "Random Forest",
+      "kind": "rf",
+      "cvR2LogMean": 0.8648,
+      "cvR2LogStd": 0.0101,
+      "cvMaeLogMean": 0.226,
+      "test": {
+        "r2": 0.8481,
+        "r2Log": 0.8224,
+        "mae": 1.4106,
+        "rmse": 4.7037
+      },
+      "r2": 0.8481,
+      "mae": 1.4106,
+      "rmse": 4.7037
+    },
+    {
+      "name": "Gradient Boosting",
+      "kind": "gbr",
+      "cvR2LogMean": 0.9179,
+      "cvR2LogStd": 0.0071,
+      "cvMaeLogMean": 0.1719,
+      "test": {
+        "r2": 0.8105,
+        "r2Log": 0.8955,
+        "mae": 1.4579,
+        "rmse": 5.2543
+      },
+      "r2": 0.8105,
+      "mae": 1.4579,
+      "rmse": 5.2543
+    }
+  ],
+  "featureImportance": [
+    {
+      "feature": "Crop Type",
+      "importance": 0.8741
+    },
+    {
+      "feature": "State",
+      "importance": 0.0595
+    },
+    {
+      "feature": "Cultivated Area (log)",
+      "importance": 0.0347
+    },
+    {
+      "feature": "Annual Rainfall",
+      "importance": 0.0211
+    },
+    {
+      "feature": "Crop Year",
+      "importance": 0.0042
+    },
+    {
+      "feature": "Season",
+      "importance": 0.0029
+    },
+    {
+      "feature": "Fertilizer / ha",
+      "importance": 0.002
+    },
+    {
+      "feature": "Pesticide / ha",
+      "importance": 0.0015
+    }
+  ],
+  "cleaningSummary": {
+    "rawRows": 19689,
+    "afterDedup": 19689,
+    "coconutExcluded": 165,
+    "outliersRemoved": 64,
+    "finalRows": 19348,
+    "droppedLeakageColumns": [
+      "Production"
+    ],
+    "yearMin": 1997,
+    "yearMax": 2020,
+    "uniqueStates": 30,
+    "uniqueCrops": 54,
+    "uniqueSeasons": 6
+  }
+}

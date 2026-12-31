@@ -1,0 +1,702 @@
+[
+  {
+    "input": {
+      "state": "Madhya Pradesh",
+      "crop": "Wheat",
+      "season": "Rabi",
+      "cropYear": 2017,
+      "annualRainfall": 800.0,
+      "area": 5802980.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 1.786693,
+    "actualYield": 3.345882
+  },
+  {
+    "input": {
+      "state": "West Bengal",
+      "crop": "Tobacco",
+      "season": "Whole Year",
+      "cropYear": 2017,
+      "annualRainfall": 1830.0,
+      "area": 13985.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.29
+  },
+  {
+    "input": {
+      "state": "Telangana",
+      "crop": "Banana",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 815.7,
+      "area": 1717.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 41.406334,
+    "actualYield": 64.510833
+  },
+  {
+    "input": {
+      "state": "Kerala",
+      "crop": "Wheat",
+      "season": "Whole Year",
+      "cropYear": 2017,
+      "annualRainfall": 2664.8,
+      "area": 1.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 1.770678,
+    "actualYield": 1.0
+  },
+  {
+    "input": {
+      "state": "Jharkhand",
+      "crop": "Other Kharif pulses",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1137.8,
+      "area": 17041.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.630526
+  },
+  {
+    "input": {
+      "state": "Jammu and Kashmir",
+      "crop": "Rice",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1324.1,
+      "area": 280513.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 2.039954,
+    "actualYield": 2.0755
+  },
+  {
+    "input": {
+      "state": "Punjab",
+      "crop": "Sesamum",
+      "season": "Kharif",
+      "cropYear": 2018,
+      "annualRainfall": 585.5,
+      "area": 2900.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.34125
+  },
+  {
+    "input": {
+      "state": "West Bengal",
+      "crop": "Moong(Green Gram)",
+      "season": "Rabi",
+      "cropYear": 2018,
+      "annualRainfall": 2012.6,
+      "area": 965.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.694444
+  },
+  {
+    "input": {
+      "state": "Karnataka",
+      "crop": "Onion",
+      "season": "Rabi",
+      "cropYear": 2019,
+      "annualRainfall": 1422.3,
+      "area": 36940.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 7.78781,
+    "actualYield": 13.218846
+  },
+  {
+    "input": {
+      "state": "Telangana",
+      "crop": "Arhar/Tur",
+      "season": "Rabi",
+      "cropYear": 2017,
+      "annualRainfall": 815.7,
+      "area": 338.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.793636
+  },
+  {
+    "input": {
+      "state": "Gujarat",
+      "crop": "Other Cereals",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 814.8,
+      "area": 2888.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.774615
+  },
+  {
+    "input": {
+      "state": "Uttar Pradesh",
+      "crop": "Sugarcane",
+      "season": "Kharif",
+      "cropYear": 2018,
+      "annualRainfall": 792.8,
+      "area": 2223805.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 59.470414,
+    "actualYield": 68.777867
+  },
+  {
+    "input": {
+      "state": "Nagaland",
+      "crop": "Castor seed",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 1722.1,
+      "area": 350.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.624444
+  },
+  {
+    "input": {
+      "state": "Karnataka",
+      "crop": "Maize",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 1111.7,
+      "area": 1183334.0,
+      "fertilizerPerHa": 157.4400000338028,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 2.188861,
+    "actualYield": 4.282857
+  },
+  {
+    "input": {
+      "state": "Jharkhand",
+      "crop": "Niger seed",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1137.8,
+      "area": 3117.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.481667
+  },
+  {
+    "input": {
+      "state": "Bihar",
+      "crop": "Jute",
+      "season": "Kharif",
+      "cropYear": 2018,
+      "annualRainfall": 1521.4,
+      "area": 70634.0,
+      "fertilizerPerHa": 162.20000000000002,
+      "pesticidePerHa": 0.35000000000000003
+    },
+    "sklearnPrediction": 10.88339,
+    "actualYield": 12.475
+  },
+  {
+    "input": {
+      "state": "West Bengal",
+      "crop": "Gram",
+      "season": "Rabi",
+      "cropYear": 2017,
+      "annualRainfall": 1830.0,
+      "area": 29603.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.339474
+  },
+  {
+    "input": {
+      "state": "Haryana",
+      "crop": "Coriander",
+      "season": "Whole Year",
+      "cropYear": 2019,
+      "annualRainfall": 351.8,
+      "area": 2163.6,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37000000000000005
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 3.844737
+  },
+  {
+    "input": {
+      "state": "Tamil Nadu",
+      "crop": "Maize",
+      "season": "Rabi",
+      "cropYear": 2018,
+      "annualRainfall": 986.2,
+      "area": 221658.0,
+      "fertilizerPerHa": 162.20000000000002,
+      "pesticidePerHa": 0.35000000000000003
+    },
+    "sklearnPrediction": 3.919847,
+    "actualYield": 6.984
+  },
+  {
+    "input": {
+      "state": "Odisha",
+      "crop": "Horse-gram",
+      "season": "Winter",
+      "cropYear": 2019,
+      "annualRainfall": 1593.9,
+      "area": 22722.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.400345
+  },
+  {
+    "input": {
+      "state": "Gujarat",
+      "crop": "Ragi",
+      "season": "Kharif",
+      "cropYear": 2018,
+      "annualRainfall": 1125.4,
+      "area": 11994.0,
+      "fertilizerPerHa": 162.20000000000002,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.786667
+  },
+  {
+    "input": {
+      "state": "Nagaland",
+      "crop": "Jute",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1593.0,
+      "area": 3080.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 2.184566,
+    "actualYield": 1.9025
+  },
+  {
+    "input": {
+      "state": "Karnataka",
+      "crop": "Cotton(lint)",
+      "season": "Rabi",
+      "cropYear": 2018,
+      "annualRainfall": 1419.1,
+      "area": 4507.0,
+      "fertilizerPerHa": 162.20000000000002,
+      "pesticidePerHa": 0.35000000000000003
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.845714
+  },
+  {
+    "input": {
+      "state": "Uttarakhand",
+      "crop": "Rice",
+      "season": "Summer",
+      "cropYear": 2018,
+      "annualRainfall": 1373.0,
+      "area": 15682.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 2.580832,
+    "actualYield": 3.283333
+  },
+  {
+    "input": {
+      "state": "Uttar Pradesh",
+      "crop": "Moong(Green Gram)",
+      "season": "Summer",
+      "cropYear": 2019,
+      "annualRainfall": 814.5,
+      "area": 44372.0,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.854364
+  },
+  {
+    "input": {
+      "state": "Uttarakhand",
+      "crop": "Maize",
+      "season": "Summer",
+      "cropYear": 2019,
+      "annualRainfall": 1378.9,
+      "area": 362.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 1.914841,
+    "actualYield": 1.7
+  },
+  {
+    "input": {
+      "state": "Nagaland",
+      "crop": "Other Cereals",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 1722.1,
+      "area": 1260.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.022222
+  },
+  {
+    "input": {
+      "state": "Tamil Nadu",
+      "crop": "Dry chillies",
+      "season": "Whole Year",
+      "cropYear": 2017,
+      "annualRainfall": 970.9,
+      "area": 44120.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.37999999999999995
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.707742
+  },
+  {
+    "input": {
+      "state": "Punjab",
+      "crop": "Maize",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 653.2,
+      "area": 114600.0,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 2.229506,
+    "actualYield": 3.539444
+  },
+  {
+    "input": {
+      "state": "Uttarakhand",
+      "crop": "Moong(Green Gram)",
+      "season": "Summer",
+      "cropYear": 2020,
+      "annualRainfall": 1313.947826,
+      "area": 8.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.785
+  },
+  {
+    "input": {
+      "state": "Nagaland",
+      "crop": "Ragi",
+      "season": "Kharif",
+      "cropYear": 2018,
+      "annualRainfall": 1372.7,
+      "area": 350.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.982857
+  },
+  {
+    "input": {
+      "state": "Telangana",
+      "crop": "Dry chillies",
+      "season": "Rabi",
+      "cropYear": 2018,
+      "annualRainfall": 1350.3,
+      "area": 7962.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 6.026667
+  },
+  {
+    "input": {
+      "state": "Bihar",
+      "crop": "Tobacco",
+      "season": "Whole Year",
+      "cropYear": 2019,
+      "annualRainfall": 1194.7,
+      "area": 10266.0,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.7575
+  },
+  {
+    "input": {
+      "state": "Telangana",
+      "crop": "Coriander",
+      "season": "Rabi",
+      "cropYear": 2017,
+      "annualRainfall": 815.7,
+      "area": 1204.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.85625
+  },
+  {
+    "input": {
+      "state": "Jammu and Kashmir",
+      "crop": "Masoor",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1324.1,
+      "area": 213.0,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.44
+  },
+  {
+    "input": {
+      "state": "Arunachal Pradesh",
+      "crop": "Other  Rabi pulses",
+      "season": "Rabi",
+      "cropYear": 2019,
+      "annualRainfall": 2433.3,
+      "area": 1273.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.711053
+  },
+  {
+    "input": {
+      "state": "Karnataka",
+      "crop": "Dry chillies",
+      "season": "Summer",
+      "cropYear": 2017,
+      "annualRainfall": 1111.7,
+      "area": 7164.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 2.0472
+  },
+  {
+    "input": {
+      "state": "Gujarat",
+      "crop": "Soyabean",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1067.8,
+      "area": 100624.0,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.314706
+  },
+  {
+    "input": {
+      "state": "Punjab",
+      "crop": "Groundnut",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 497.5,
+      "area": 1200.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.92
+  },
+  {
+    "input": {
+      "state": "Telangana",
+      "crop": "Cowpea(Lobia)",
+      "season": "Rabi",
+      "cropYear": 2019,
+      "annualRainfall": 1031.7,
+      "area": 2378.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.965172
+  },
+  {
+    "input": {
+      "state": "Chhattisgarh",
+      "crop": "Sweet potato",
+      "season": "Whole Year",
+      "cropYear": 2018,
+      "annualRainfall": 1515.5,
+      "area": 2561.0,
+      "fertilizerPerHa": 162.20000000000002,
+      "pesticidePerHa": 0.35000000000000003
+    },
+    "sklearnPrediction": 6.8721,
+    "actualYield": 4.819167
+  },
+  {
+    "input": {
+      "state": "Andhra Pradesh",
+      "crop": "Tapioca",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 899.2,
+      "area": 6986.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37000000000000005
+    },
+    "sklearnPrediction": 14.044251,
+    "actualYield": 13.611667
+  },
+  {
+    "input": {
+      "state": "Kerala",
+      "crop": "Rice",
+      "season": "Autumn",
+      "cropYear": 2017,
+      "annualRainfall": 2664.8,
+      "area": 58278.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 2.141475,
+    "actualYield": 2.217692
+  },
+  {
+    "input": {
+      "state": "Jharkhand",
+      "crop": "Horse-gram",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1137.8,
+      "area": 20264.0,
+      "fertilizerPerHa": 171.76000000000002,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.645238
+  },
+  {
+    "input": {
+      "state": "Haryana",
+      "crop": "Sunflower",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 351.8,
+      "area": 9050.0,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 1.7625
+  },
+  {
+    "input": {
+      "state": "Karnataka",
+      "crop": "Turmeric",
+      "season": "Whole Year",
+      "cropYear": 2018,
+      "annualRainfall": 1419.1,
+      "area": 26579.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 2.819115,
+    "actualYield": 5.617143
+  },
+  {
+    "input": {
+      "state": "Haryana",
+      "crop": "Urad",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 417.1,
+      "area": 1500.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 0.32
+  },
+  {
+    "input": {
+      "state": "Puducherry",
+      "crop": "Dry chillies",
+      "season": "Rabi",
+      "cropYear": 2018,
+      "annualRainfall": 1693.9,
+      "area": 2.0,
+      "fertilizerPerHa": 162.2,
+      "pesticidePerHa": 0.35
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 10.5
+  },
+  {
+    "input": {
+      "state": "Tamil Nadu",
+      "crop": "Groundnut",
+      "season": "Kharif",
+      "cropYear": 2017,
+      "annualRainfall": 970.9,
+      "area": 188544.0,
+      "fertilizerPerHa": 157.44,
+      "pesticidePerHa": 0.38
+    },
+    "sklearnPrediction": 0.806844,
+    "actualYield": 2.411667
+  },
+  {
+    "input": {
+      "state": "Nagaland",
+      "crop": "Sweet potato",
+      "season": "Kharif",
+      "cropYear": 2019,
+      "annualRainfall": 1593.0,
+      "area": 1880.0,
+      "fertilizerPerHa": 171.76,
+      "pesticidePerHa": 0.37
+    },
+    "sklearnPrediction": 8.481049,
+    "actualYield": 8.515455
+  }
+]

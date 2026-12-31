@@ -1,0 +1,365 @@
+{
+  "totalRecords": 19348,
+  "rawRecords": 19689,
+  "avgYield": 4.22,
+  "medianYield": 1.02,
+  "uniqueStates": 30,
+  "uniqueCrops": 54,
+  "yearRange": "1997-2020",
+  "coconutExcluded": 165,
+  "outliersRemoved": 64,
+  "topCrops": [
+    {
+      "crop": "Sugarcane",
+      "avgYield": 51.73,
+      "medianYield": 53.16,
+      "records": 605
+    },
+    {
+      "crop": "Banana",
+      "avgYield": 27.07,
+      "medianYield": 17.96,
+      "records": 243
+    },
+    {
+      "crop": "Tapioca",
+      "avgYield": 16.75,
+      "medianYield": 11.14,
+      "records": 200
+    },
+    {
+      "crop": "Potato",
+      "avgYield": 12.02,
+      "medianYield": 10.17,
+      "records": 624
+    },
+    {
+      "crop": "Onion",
+      "avgYield": 11.73,
+      "medianYield": 9.33,
+      "records": 444
+    },
+    {
+      "crop": "Sweet potato",
+      "avgYield": 9.41,
+      "medianYield": 8.53,
+      "records": 268
+    },
+    {
+      "crop": "Jute",
+      "avgYield": 8.24,
+      "medianYield": 8.36,
+      "records": 166
+    },
+    {
+      "crop": "Mesta",
+      "avgYield": 5.47,
+      "medianYield": 5.22,
+      "records": 207
+    },
+    {
+      "crop": "Ginger",
+      "avgYield": 6.48,
+      "medianYield": 4.98,
+      "records": 321
+    },
+    {
+      "crop": "Garlic",
+      "avgYield": 4.58,
+      "medianYield": 3.46,
+      "records": 248
+    },
+    {
+      "crop": "Rice",
+      "avgYield": 2.22,
+      "medianYield": 2.2,
+      "records": 1197
+    },
+    {
+      "crop": "Turmeric",
+      "avgYield": 3.36,
+      "medianYield": 2.02,
+      "records": 334
+    }
+  ],
+  "seasonalTrends": [
+    {
+      "season": "Kharif",
+      "avgYield": 2.38,
+      "medianYield": 0.93,
+      "records": 8157
+    },
+    {
+      "season": "Rabi",
+      "avgYield": 1.98,
+      "medianYield": 0.9,
+      "records": 5727
+    },
+    {
+      "season": "Summer",
+      "avgYield": 2.93,
+      "medianYield": 1.67,
+      "records": 1190
+    },
+    {
+      "season": "Autumn",
+      "avgYield": 1.53,
+      "medianYield": 1.09,
+      "records": 413
+    },
+    {
+      "season": "Winter",
+      "avgYield": 5.13,
+      "medianYield": 1.54,
+      "records": 388
+    },
+    {
+      "season": "Whole Year",
+      "avgYield": 12.9,
+      "medianYield": 3.41,
+      "records": 3473
+    }
+  ],
+  "yearlyTrends": [
+    {
+      "year": 1997,
+      "avgYield": 3.69,
+      "medianYield": 0.94,
+      "records": 402
+    },
+    {
+      "year": 1998,
+      "avgYield": 4.33,
+      "medianYield": 0.97,
+      "records": 641
+    },
+    {
+      "year": 1999,
+      "avgYield": 4.36,
+      "medianYield": 0.98,
+      "records": 641
+    },
+    {
+      "year": 2000,
+      "avgYield": 3.9,
+      "medianYield": 0.91,
+      "records": 761
+    },
+    {
+      "year": 2001,
+      "avgYield": 3.91,
+      "medianYield": 0.92,
+      "records": 739
+    },
+    {
+      "year": 2002,
+      "avgYield": 3.82,
+      "medianYield": 0.87,
+      "records": 801
+    },
+    {
+      "year": 2003,
+      "avgYield": 3.97,
+      "medianYield": 1.0,
+      "records": 788
+    },
+    {
+      "year": 2004,
+      "avgYield": 3.88,
+      "medianYield": 0.93,
+      "records": 776
+    },
+    {
+      "year": 2005,
+      "avgYield": 4.13,
+      "medianYield": 0.97,
+      "records": 795
+    },
+    {
+      "year": 2006,
+      "avgYield": 4.04,
+      "medianYield": 0.97,
+      "records": 812
+    },
+    {
+      "year": 2007,
+      "avgYield": 4.07,
+      "medianYield": 0.99,
+      "records": 820
+    },
+    {
+      "year": 2008,
+      "avgYield": 4.15,
+      "medianYield": 1.0,
+      "records": 835
+    },
+    {
+      "year": 2009,
+      "avgYield": 4.04,
+      "medianYield": 0.96,
+      "records": 850
+    },
+    {
+      "year": 2010,
+      "avgYield": 3.86,
+      "medianYield": 1.02,
+      "records": 841
+    },
+    {
+      "year": 2011,
+      "avgYield": 4.14,
+      "medianYield": 1.04,
+      "records": 886
+    },
+    {
+      "year": 2012,
+      "avgYield": 4.31,
+      "medianYield": 1.11,
+      "records": 874
+    },
+    {
+      "year": 2013,
+      "avgYield": 4.77,
+      "medianYield": 1.16,
+      "records": 952
+    },
+    {
+      "year": 2014,
+      "avgYield": 4.63,
+      "medianYield": 1.12,
+      "records": 943
+    },
+    {
+      "year": 2015,
+      "avgYield": 4.34,
+      "medianYield": 1.08,
+      "records": 984
+    },
+    {
+      "year": 2016,
+      "avgYield": 4.32,
+      "medianYield": 1.12,
+      "records": 1024
+    },
+    {
+      "year": 2017,
+      "avgYield": 4.52,
+      "medianYield": 1.17,
+      "records": 1049
+    },
+    {
+      "year": 2018,
+      "avgYield": 4.52,
+      "medianYield": 1.14,
+      "records": 1045
+    },
+    {
+      "year": 2019,
+      "avgYield": 4.57,
+      "medianYield": 1.17,
+      "records": 1052
+    },
+    {
+      "year": 2020,
+      "avgYield": 4.42,
+      "medianYield": 1.12,
+      "records": 37
+    }
+  ],
+  "states": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "crops": [
+    "Arecanut",
+    "Arhar/Tur",
+    "Bajra",
+    "Banana",
+    "Barley",
+    "Black pepper",
+    "Cardamom",
+    "Cashewnut",
+    "Castor seed",
+    "Coriander",
+    "Cotton(lint)",
+    "Cowpea(Lobia)",
+    "Dry chillies",
+    "Garlic",
+    "Ginger",
+    "Gram",
+    "Groundnut",
+    "Guar seed",
+    "Horse-gram",
+    "Jowar",
+    "Jute",
+    "Khesari",
+    "Linseed",
+    "Maize",
+    "Masoor",
+    "Mesta",
+    "Moong(Green Gram)",
+    "Moth",
+    "Niger seed",
+    "Oilseeds total",
+    "Onion",
+    "Other  Rabi pulses",
+    "Other Cereals",
+    "Other Kharif pulses",
+    "Other Summer Pulses",
+    "Peas & beans (Pulses)",
+    "Potato",
+    "Ragi",
+    "Rapeseed &Mustard",
+    "Rice",
+    "Safflower",
+    "Sannhamp",
+    "Sesamum",
+    "Small millets",
+    "Soyabean",
+    "Sugarcane",
+    "Sunflower",
+    "Sweet potato",
+    "Tapioca",
+    "Tobacco",
+    "Turmeric",
+    "Urad",
+    "Wheat",
+    "other oilseeds"
+  ],
+  "seasons": [
+    "Autumn",
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Whole Year",
+    "Winter"
+  ]
+}
