@@ -1,5 +1,10 @@
 # Indian Crop Yield Prediction using Machine Learning
 
+[![CI](https://github.com/Shivasai-mallarapu/crop-yield-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/Shivasai-mallarapu/crop-yield-prediction/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)
+![React](https://img.shields.io/badge/React-19-61dafb.svg)
+
 An end-to-end data science and full-stack web project that trains, evaluates, and serves a real **scikit-learn Random Forest** regression pipeline on **19,689 historical Indian state-level agricultural records (1997–2020)**.
 
 > **Key Engineering Highlights:**

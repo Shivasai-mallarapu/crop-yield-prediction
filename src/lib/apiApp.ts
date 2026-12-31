@@ -1,7 +1,33 @@
 import express from 'express';
-import datasetStats from '../../artifacts/dataset_stats.json' with { type: 'json' };
-import modelMetrics from '../../artifacts/model_metrics.json' with { type: 'json' };
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { MODEL_EXPORT, predictYieldFromModel } from './modelInference.ts';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+function loadArtifactJson<T>(filename: string): T {
+  const candidates = [
+    path.resolve(process.cwd(), 'artifacts', filename),
+    path.resolve(__dirname, '..', '..', 'artifacts', filename),
+  ];
+  for (const candidate of candidates) {
+    if (fs.existsSync(candidate)) {
+      return JSON.parse(fs.readFileSync(candidate, 'utf-8')) as T;
+    }
+  }
+  throw new Error(`Artifact not found: ${filename}`);
+}
+
+const datasetStats = loadArtifactJson<{
+  states: string[];
+  crops: string[];
+  seasons: string[];
+  yearRange: string;
+  [key: string]: unknown;
+}>('dataset_stats.json');
+const modelMetrics = loadArtifactJson<Record<string, unknown>>('model_metrics.json');
 
 export interface HistoryEntry {
   expectedYield: number;

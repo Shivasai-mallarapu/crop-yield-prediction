@@ -36,7 +36,7 @@ python -m pytest -v
 4. **Output Directory:** `dist`
 5. `vercel.json` routes `/api/(.*)` to `api/index.ts` (which serves deterministic inference from `artifacts/model_export.json`) and SPA routes to `/index.html`.
 
-> **Note:** No `GEMINI_API_KEY` or external database is required for the default deployment. In-memory prediction history resets on serverless cold starts.
+> **Note:** No external API keys or database are required for the default deployment. In-memory prediction history resets on serverless cold starts.
 
 ## Docker Deployment
 

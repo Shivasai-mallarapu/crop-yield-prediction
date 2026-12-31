@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Run pytest suite
+        run: python -m pytest -v
+
+  web-build-and-parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install Node dependencies
+        run: npm ci
+      - name: Type-check TypeScript
+        run: npm run lint
+      - name: Build production frontend
+        run: npm run build
+      - name: Verify Python-to-TypeScript prediction parity
+        run: |
+          npx tsx -e "import fs from 'node:fs'; import { predictYieldFromModel } from './src/lib/modelInference.ts'; const samples = JSON.parse(fs.readFileSync('artifacts/parity_samples.json','utf8')); let maxDiff = 0; for (const s of samples) { const res = predictYieldFromModel(s.input); const diff = Math.abs(res.predictedYield - s.sklearnPrediction); if (diff > maxDiff) maxDiff = diff; } console.log('Parity OK maxDiff=' + maxDiff.toFixed(6)); if (maxDiff > 0.002) process.exit(1);"

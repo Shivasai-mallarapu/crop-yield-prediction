@@ -1,13 +1,15 @@
-FROM node:20-slim
+FROM node:22-slim
 
 WORKDIR /app
 
 COPY package*.json ./
-RUN npm install
+RUN npm ci
 
 COPY . .
 RUN npm run build
 
+ENV NODE_ENV=production
+ENV PORT=3000
 EXPOSE 3000
 
-CMD ["npm", "start"]
+CMD ["npx", "tsx", "server.ts"]
