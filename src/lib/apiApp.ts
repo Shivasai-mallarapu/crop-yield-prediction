@@ -2,32 +2,35 @@ import express from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { MODEL_EXPORT, predictYieldFromModel } from './modelInference.ts';
+import { MODEL_EXPORT, predictYieldFromModel } from './modelInference.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-function loadArtifactJson<T>(filename: string): T {
-  const candidates = [
-    path.resolve(process.cwd(), 'artifacts', filename),
-    path.resolve(__dirname, '..', '..', 'artifacts', filename),
-  ];
-  for (const candidate of candidates) {
-    if (fs.existsSync(candidate)) {
-      return JSON.parse(fs.readFileSync(candidate, 'utf-8')) as T;
-    }
-  }
-  throw new Error(`Artifact not found: ${filename}`);
-}
+const readStats = () => {
+  const p1 = path.join(process.cwd(), 'artifacts', 'dataset_stats.json');
+  const raw = fs.existsSync(p1)
+    ? fs.readFileSync(p1, 'utf-8')
+    : fs.readFileSync(path.join(__dirname, '..', '..', 'artifacts', 'dataset_stats.json'), 'utf-8');
+  return JSON.parse(raw) as {
+    states: string[];
+    crops: string[];
+    seasons: string[];
+    yearRange: string;
+    [key: string]: unknown;
+  };
+};
 
-const datasetStats = loadArtifactJson<{
-  states: string[];
-  crops: string[];
-  seasons: string[];
-  yearRange: string;
-  [key: string]: unknown;
-}>('dataset_stats.json');
-const modelMetrics = loadArtifactJson<Record<string, unknown>>('model_metrics.json');
+const readMetrics = () => {
+  const p1 = path.join(process.cwd(), 'artifacts', 'model_metrics.json');
+  const raw = fs.existsSync(p1)
+    ? fs.readFileSync(p1, 'utf-8')
+    : fs.readFileSync(path.join(__dirname, '..', '..', 'artifacts', 'model_metrics.json'), 'utf-8');
+  return JSON.parse(raw) as Record<string, unknown>;
+};
+
+const datasetStats = readStats();
+const modelMetrics = readMetrics();
 
 export interface HistoryEntry {
   expectedYield: number;

@@ -1,4 +1,4 @@
-import { createApiApp } from '../src/lib/apiApp.ts';
+import { createApiApp } from '../src/lib/apiApp.js';
 
 const app = createApiApp();
 

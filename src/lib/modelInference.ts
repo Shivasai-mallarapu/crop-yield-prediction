@@ -5,20 +5,16 @@ import { fileURLToPath } from 'node:url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-function loadJsonArtifact<T>(filename: string): T {
-  const candidates = [
-    path.resolve(process.cwd(), 'artifacts', filename),
-    path.resolve(__dirname, '..', '..', 'artifacts', filename),
-  ];
-  for (const candidate of candidates) {
-    if (fs.existsSync(candidate)) {
-      return JSON.parse(fs.readFileSync(candidate, 'utf-8')) as T;
-    }
+const loadModelExport = (): ModelExport => {
+  const p1 = path.join(process.cwd(), 'artifacts', 'model_export.json');
+  if (fs.existsSync(p1)) {
+    return JSON.parse(fs.readFileSync(p1, 'utf-8')) as ModelExport;
   }
-  throw new Error(`Artifact not found: ${filename} (searched: ${candidates.join(', ')})`);
-}
+  const p2 = path.join(__dirname, '..', '..', 'artifacts', 'model_export.json');
+  return JSON.parse(fs.readFileSync(p2, 'utf-8')) as ModelExport;
+};
 
-const modelExportData = loadJsonArtifact<ModelExport>('model_export.json');
+const modelExportData = loadModelExport();
 
 export interface SerializedTree {
   children_left: number[];
